@@ -13,7 +13,7 @@
   - 1월 12일 : (5시간 21분) 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술
   - 1월 12일 ~ 13일 : (12시간 7분) 스프링 핵심 원리 - 기본편
   - 1월 14일 : (5시간 40분) 모든 개발자를 위한 HTTP 웹 기본 지식
-  - 1월 14일 ~ 15일 : (15시간 22분) 스프링 MVC 1편 - 백엔드 웹 개발 핵심 기술
+  - 1월 14일 ~ 15일 : (15시간 22분) 스프링 MVC 1편 - 백엔드 웹 개발 핵심 기술 > 샘플 웹 애플리케이션 개발 포함
   - 1월 16일 ~ 17일 : (21시간 5분) 스프링 MVC 2편 - 백엔드 웹 개발 활용 기술 > JPA 강의로 대체될 수도 있음
 
 ### 1.2. Clone coding (1월 19일, 1월 20일)
@@ -23,7 +23,7 @@
   - 1월 19일 : [reddit clone coding] full. 4시간 17분 영상 존재. 
     - 영상 : https://www.youtube.com/watch?v=LfZ7xdMPytI&list=PLSVW22jAG8pAGrwFjsUERCu9WSo2-uEMg&index=23&ab_channel=ProgrammingTechie
     - 가이드 페이지 : https://programmingtechie.com/2020/05/14/building-a-reddit-clone-with-spring-boot-and-angular/
-  - 1월 20일 : clone coding 한개 더
+  - 1월 20일 : lms platform 관련 clone coding 한개 더 리서치 중 (마땅치 않을 시 결제 기능 clone coding 진행)
 
 ---
 
