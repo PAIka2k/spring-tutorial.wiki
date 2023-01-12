@@ -39,6 +39,10 @@
   - 필요 기능 상세화 및 개발 일정 상세화
   - 사용 api 설계
 
+- 필요 기능 구현
+- 각 필요 기능 단위 API 연동 테스트
+- 각 필요 기능 단위 성능 테스트
+
 - 필요 기능
   - [유저 > 전체 회원 기능](https://github.com/PAIka2k/spring-tutorial/wiki/functional-specification#21-%EC%A0%84%EC%B2%B4-%ED%9A%8C%EC%9B%90-%EA%B8%B0%EB%8A%A5) 구현 (강의 구매 제외)
   - [게시판 > 강의 리스트 기능](https://github.com/PAIka2k/spring-tutorial/wiki/functional-specification#11-%EA%B0%95%EC%9D%98-%EB%A6%AC%EC%8A%A4%ED%8A%B8) 구현
@@ -48,3 +52,4 @@
   - [유저 > 강의 구매 기능](https://github.com/PAIka2k/spring-tutorial/wiki/functional-specification#21-%EC%A0%84%EC%B2%B4-%ED%9A%8C%EC%9B%90-%EA%B8%B0%EB%8A%A5) 구현 
 
 ### 2.2 frontend
+- 1월 18일 : css template 리서치
