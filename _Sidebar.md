@@ -1,6 +1,6 @@
 # 환경 설정
-- [데이터 네이밍](https://github.com/pai-seocho/illegal-detection-NIPA-2022/wiki/data-naming)
-- [데이터 업데이트](https://github.com/pai-seocho/illegal-detection-NIPA-2022/wiki/2022-data-update)
+- []()
+- []()
 
 ## 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술
 - [1. 프로젝트 환경설정]()
